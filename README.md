@@ -47,7 +47,7 @@ TNBC (n = 123) versus other breast cancers (ER-positive or HER2-positive, n = 60
 
 The four extracellular matrix genes carry some signal but are not enough on their own. The wider panel separates TNBC from the other groups very well, which fits TNBC being transcriptionally distinct from hormone receptor positive tumours.
 
-![ROC curves](results/roc_curves.png)
+![ROC curves](roc_curves.png)
 
 ## Limitations
 
