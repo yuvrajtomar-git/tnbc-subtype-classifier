@@ -54,7 +54,7 @@ TNBC (n = 123) versus other breast cancers (n = 600). Values are means over 5-fo
 
 ### External validation (trained on TCGA, tested on METABRIC)
 
-TCGA-BRCA: 723 labelled samples (TNBC 123). METABRIC: [fill] labelled samples (TNBC [fill]). [fill] genes shared by both cohorts; [fill] genes were dropped from the receptor-independent panel for correlating with ESR1, PGR or ERBB2.
+TCGA-BRCA: 723 labelled samples (TNBC 123). METABRIC: 1,965 labelled samples (TNBC 320). The two cohorts share 16,258 genes, and 997 genes were dropped from the receptor-independent panel for correlating with ESR1, PGR or ERBB2 (this count can include genes with no variation, whose correlations are undefined).
 
 | Features | Model | ROC AUC (95% CI) | Average precision |
 |----------|-------|------------------|-------------------|
@@ -71,12 +71,17 @@ The four extracellular matrix genes carry some signal but are weaker in the inde
 
 ### Survival in METABRIC (receptor-independent logistic regression score)
 
-| Endpoint | n | Events | Log-rank p (high vs low) | Cox hazard ratio per SD (95% CI) |
-|----------|---|--------|--------------------------|----------------------------------|
-| Overall survival | 1964 | 1135 | 0.016 | 1.07 (1.00 to 1.13) |
-| Disease-specific survival | 1963 | 641 | 0.67 | 1.10 (1.02 to 1.19) |
+| Endpoint | n | Events | Log-rank p (high vs low) | Cox hazard ratio per SD (95% CI) | Cox p |
+|----------|---|--------|--------------------------|----------------------------------|-------|
+| Overall survival | 1964 | 1135 | 0.016 | 1.07 (1.00 to 1.13) | 0.038 |
+| Disease-specific survival | 1963 | 641 | 0.67 | 1.10 (1.02 to 1.19) | 0.009 |
 
 The association with survival is weak and inconsistent between the two endpoints, so it should be read as exploratory, not as evidence that the score is prognostic. Kaplan-Meier curves are in `km_overall_survival.png` and `km_disease-specific_survival.png`.
+
+![Overall survival](km_overall_survival.png)
+![Disease-specific survival](km_disease-specific_survival.png)
+
+
 
 ## Limitations
 
